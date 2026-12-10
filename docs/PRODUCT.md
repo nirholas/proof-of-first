@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Timestamp a claim, canonical URL, and content digest as a signed first-of-kind record.
+Wrap your text (a claim, a URL, context) in a hashed JSON `claim` record and show how it sizes against the 4,096-byte Solana transaction v1 limit. Nothing is signed, timestamped on chain or verified.
 
 ## User flow
 
